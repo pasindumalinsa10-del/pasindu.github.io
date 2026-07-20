@@ -1,0 +1,512 @@
+/* ===========================
+   PASINDU GAMING APK
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Orbitron',sans-serif;
+    background:#050816;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.animated-bg{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#020617,#07122b,#0f172a);
+    z-index:-5;
+    overflow:hidden;
+}
+
+.animated-bg span{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:cyan;
+    border-radius:50%;
+    opacity:.2;
+    box-shadow:0 0 25px cyan;
+    animation:float 18s linear infinite;
+}
+
+.animated-bg span:nth-child(1){left:10%;animation-delay:0s;}
+.animated-bg span:nth-child(2){left:20%;animation-delay:2s;}
+.animated-bg span:nth-child(3){left:35%;animation-delay:4s;}
+.animated-bg span:nth-child(4){left:50%;animation-delay:1s;}
+.animated-bg span:nth-child(5){left:65%;animation-delay:3s;}
+.animated-bg span:nth-child(6){left:75%;animation-delay:5s;}
+.animated-bg span:nth-child(7){left:90%;animation-delay:2s;}
+.animated-bg span:nth-child(8){left:45%;animation-delay:6s;}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh) scale(.5);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(2);
+opacity:0;
+}
+
+}
+
+/* Header */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:28px;
+
+font-weight:700;
+
+color:cyan;
+
+text-shadow:0 0 20px cyan;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+margin-left:30px;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:cyan;
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+}
+
+.glass{
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.2);
+
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+
+padding:40px;
+
+box-shadow:0 0 40px rgba(0,255,255,.3);
+
+}
+
+.hero-box{
+
+text-align:center;
+
+max-width:700px;
+
+}
+
+.hero h1{
+
+font-size:22px;
+
+letter-spacing:3px;
+
+color:#ccc;
+
+}
+
+.hero h2{
+
+font-size:60px;
+
+margin:20px 0;
+
+color:cyan;
+
+text-shadow:0 0 30px cyan;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+color:#ddd;
+
+line-height:1.8;
+
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:15px 40px;
+
+background:cyan;
+
+color:#000;
+
+text-decoration:none;
+
+font-weight:bold;
+
+border-radius:40px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px cyan;
+
+}
+
+/* Section */
+
+.section-title{
+
+text-align:center;
+
+font-size:42px;
+
+margin:80px 0 40px;
+
+color:cyan;
+
+}
+/* ===========================
+   FIRE PARTICLES
+=========================== */
+
+.fire{
+    position:fixed;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:-2;
+    overflow:hidden;
+}
+
+.fire span{
+    position:absolute;
+    bottom:-60px;
+    width:14px;
+    height:14px;
+    background:orange;
+    border-radius:50%;
+    box-shadow:0 0 20px red,0 0 40px orange;
+    animation:fire 8s linear infinite;
+}
+
+.fire span:nth-child(1){left:5%;}
+.fire span:nth-child(2){left:18%;animation-delay:1s;}
+.fire span:nth-child(3){left:32%;animation-delay:2s;}
+.fire span:nth-child(4){left:46%;animation-delay:3s;}
+.fire span:nth-child(5){left:60%;animation-delay:1.5s;}
+.fire span:nth-child(6){left:74%;animation-delay:2.5s;}
+.fire span:nth-child(7){left:88%;animation-delay:4s;}
+.fire span:nth-child(8){left:96%;animation-delay:5s;}
+
+@keyframes fire{
+0%{
+transform:translateY(0) scale(.5);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh) scale(2);
+opacity:0;
+}
+}
+
+/* ===========================
+   SMOKE
+=========================== */
+
+.smoke div{
+    position:fixed;
+    bottom:-200px;
+    width:250px;
+    height:250px;
+    background:rgba(255,255,255,.05);
+    filter:blur(60px);
+    border-radius:50%;
+    animation:smoke 18s linear infinite;
+    z-index:-3;
+}
+
+.smoke div:nth-child(1){
+left:10%;
+}
+
+.smoke div:nth-child(2){
+left:45%;
+animation-delay:6s;
+}
+
+.smoke div:nth-child(3){
+left:80%;
+animation-delay:12s;
+}
+
+@keyframes smoke{
+
+0%{
+transform:translateY(0);
+opacity:0;
+}
+
+40%{
+opacity:.35;
+}
+
+100%{
+transform:translateY(-130vh);
+opacity:0;
+}
+
+}
+
+/* ===========================
+   GAME CARDS
+=========================== */
+
+.games{
+    padding:90px 8%;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:320px;
+    transition:.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 35px cyan;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.card h3{
+    margin-top:20px;
+    color:cyan;
+}
+
+.card p{
+    color:#ccc;
+    margin:10px 0;
+}
+
+.download{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 30px;
+    background:linear-gradient(90deg,cyan,#00ff99);
+    color:#000;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.download:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px cyan;
+}
+
+/* ===========================
+   FEATURED
+=========================== */
+
+.featured-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:60px;
+}
+
+.featured{
+    width:300px;
+    text-align:center;
+}
+
+.featured i{
+    font-size:60px;
+    color:cyan;
+    margin-bottom:20px;
+    text-shadow:0 0 20px cyan;
+}
+
+.featured h3{
+    margin-bottom:15px;
+}
+
+.featured:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px cyan;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-box{
+    max-width:700px;
+    margin:80px auto;
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    margin:15px 0;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+}
+
+.contact-box button{
+    padding:15px 40px;
+    border:none;
+    border-radius:40px;
+    background:cyan;
+    color:#000;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    padding:40px;
+    text-align:center;
+}
+
+.social a{
+    color:#fff;
+    margin:0 12px;
+    font-size:28px;
+    transition:.3s;
+}
+
+.social a:hover{
+    color:cyan;
+    text-shadow:0 0 20px cyan;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:20px;
+}
+
+nav a{
+display:block;
+margin:12px 0;
+}
+
+.hero h2{
+font-size:38px;
+}
+
+.cards,
+.featured-container{
+flex-direction:column;
+align-items:center;
+}
+
+.card,
+.featured{
+width:95%;
+}
+
+}
